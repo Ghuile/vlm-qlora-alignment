@@ -1,0 +1,15 @@
+# Ignore the Python virtual environment
+venv/
+.venv/
+
+# Ignore local model checkpoints and heavy adapter weights
+qlora_pokemon_output/
+
+# Ignore Python runtime caches
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Ignore local environment variable caches or hidden IDE configs
+.env
+.DS_Store
